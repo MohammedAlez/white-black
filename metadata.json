@@ -1,0 +1,6 @@
+{
+  "name": "Black & White Blida",
+  "description": "Boutique en ligne minimaliste de vêtements pour hommes de haute qualité à Blida, Algérie. Paiement à la livraison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,620 @@
+{
+  "categories": [
+    {
+      "id": "shirts",
+      "label": "SHIRTS",
+      "frenchLabel": "CHEMISES & T-SHIRTS",
+      "arabicLabel": "تيشرتات وقمصان"
+    },
+    {
+      "id": "ensembles",
+      "label": "SETS",
+      "frenchLabel": "ENSEMBLES",
+      "arabicLabel": "أطقم كاملة"
+    },
+    {
+      "id": "shoes",
+      "label": "SHOES",
+      "frenchLabel": "CHAUSSURES",
+      "arabicLabel": "أحذية فاخرة"
+    },
+    {
+      "id": "caps",
+      "label": "CAPS",
+      "frenchLabel": "CASQUETTES",
+      "arabicLabel": "قبعات رياضية"
+    }
+  ],
+  "products": [
+    {
+      "id": "cap-balenciaga",
+      "name": "Balenciaga Cap",
+      "frenchName": "Casquette Balenciaga",
+      "arabicName": "قبعة بالنسياغا",
+      "description": "Casquette de baseball classique Balenciaga en coton de qualité supérieure, brodée avec précision.",
+      "arabicDescription": "قبعة بيسبول كلاسيكية من بالنسياغا مصنوعة من القطن الفاخر مع تطريز دقيق وشعار الماركة.",
+      "price": 3800,
+      "category": "caps",
+      "images": ["/products/cap-balenciaga (1).png", "/products/cap-balenciaga (2).png"],
+      "colors": [
+        {
+          "name": "Black",
+          "frenchName": "Noir",
+          "arabicName": "أسود",
+          "value": "#111111"
+        },
+        {
+          "name": "White",
+          "frenchName": "Blanc",
+          "arabicName": "أبيض",
+          "value": "#FFFFFF"
+        }
+      ],
+      "sizes": [
+        "S/M",
+        "L/XL"
+      ],
+      "rating": 4.8,
+      "reviewsCount": 14,
+      "details": [
+        "100% Coton premium",
+        "Fermeture arrière ajustable",
+        "Logo Balenciaga brodé",
+        "Livraison express sur 58 Wilayas"
+      ],
+      "arabicDetails": [
+        "قطن ممتاز 100%",
+        "إبزيم خلفي قابل للتعديل",
+        "شعار بالنسياغا مطرز بدقة",
+        "توصيل سريع لـ 58 ولاية"
+      ],
+      "isBestSeller": false,
+      "isNewArrival": true
+    },
+    {
+      "id": "t-shirt-dior",
+      "name": "Dior Premium Tee",
+      "frenchName": "T-Shirt Dior Premium",
+      "arabicName": "تيشرت ديور فاخر",
+      "description": "T-shirt Dior confectionné en coton de luxe de grammage lourd, arborant le logo signature finement brodé.",
+      "arabicDescription": "تيشرت ديور مصنوع من القطن الفاخر ذو الوزن الثقيل، يتميز بتطريز دقيق لشعار الماركة الشهير.",
+      "price": 4500,
+      "category": "shirts",
+      "images": [
+        "/products/t-shirt-dior (1).png",
+        "/products/t-shirt-dior (2).png"
+      ],
+      "colors": [
+        {
+          "name": "Jet Black",
+          "frenchName": "Noir Intense",
+          "arabicName": "أسود داكن",
+          "value": "#111111"
+        },
+        {
+          "name": "Pure White",
+          "frenchName": "Blanc Pur",
+          "arabicName": "أبيض ناصع",
+          "value": "#FFFFFF"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "rating": 4.9,
+      "reviewsCount": 19,
+      "details": [
+        "100% Coton de luxe lourd",
+        "Col rond côtelé robuste",
+        "Logo Dior brodé sur la poitrine",
+        "Coupe droite élégante"
+      ],
+      "arabicDetails": [
+        "قطن فاخر ثقيل الوزن 100%",
+        "ياقة دائرية متينة",
+        "شعار ديور مطرز على الصدر",
+        "قصة مستقيمة أنيقة وملائمة"
+      ],
+      "isBestSeller": true,
+      "isNewArrival": false
+    },
+    {
+      "id": "t-shirt-off-white",
+      "name": "Off-White Oversized Tee",
+      "frenchName": "T-Shirt Off-White Oversize",
+      "arabicName": "تيشرت أوف وايت فضفاض",
+      "description": "T-shirt Off-White à coupe décontractée oversize avec l'emblématique imprimé graphique de la marque au dos.",
+      "arabicDescription": "تيشرت أوف وايت بقصة فضفاضة مريحة مع الطبعة الرسومية الأيقونية المميزة للماركة على الظهر.",
+      "price": 4200,
+      "category": "shirts",
+      "images": [
+        "/products/t-shirt-off-white (1).png",
+        "/products/t-shirt-off-white (2).png",
+        "/products/t-shirt-off-white (3).png"
+      ],
+      "colors": [
+        {
+          "name": "Vintage Black",
+          "frenchName": "Noir Vintage",
+          "arabicName": "أسود عتيق",
+          "value": "#1A1A1A"
+          
+        },
+        {
+          "name": "Chalk White",
+          "frenchName": "Blanc Craie",
+          "arabicName": "أبيض طباشيري",
+          "value": "#F3F3F3"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "rating": 4.7,
+      "reviewsCount": 11,
+      "details": [
+        "Coupe décontractée oversize",
+        "Coton épais premium",
+        "Graphique iconique imprimé au dos",
+        "Style streetwear de luxe"
+      ],
+      "arabicDetails": [
+        "قصة أوفرسايز فضفاضة وعصرية",
+        "قطن سميك ممتاز",
+        "طبعة جرافيك أيقونية على الظهر",
+        "تصميم ستريت وير فاخر"
+      ],
+      "isBestSeller": false,
+      "isNewArrival": false
+    },
+    {
+      "id": "t-shirt-louis-vuitton",
+      "name": "Louis Vuitton Monogram Tee",
+      "frenchName": "T-Shirt Louis Vuitton Monogram",
+      "arabicName": "تيشرت لويس فيتون مونوغرام",
+      "description": "T-shirt exclusif Louis Vuitton avec des motifs monogrammes discrets tissés dans un coton d'une douceur exceptionnelle.",
+      "arabicDescription": "تيشرت حصري من لويس فيتون يتميز بنقوش مونوغرام راقية منسوجة بقطن ناعم ومريح للغاية على البشرة.",
+      "price": 4800,
+      "category": "shirts",
+      "images": [
+        "/products/t-shirt-louis-vuitton (1).png",
+        "/products/t-shirt-louis-vuitton (2).png"
+      ],
+      "colors": [
+        {
+          "name": "Navy Blue",
+          "frenchName": "Bleu Marine",
+          "arabicName": "أزرق داكن",
+          "value": "#0F1E36"
+        },
+        {
+          "name": "Pure White",
+          "frenchName": "Blanc Pur",
+          "arabicName": "أبيض ناصع",
+          "value": "#FFFFFF"
+        }
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "rating": 5.0,
+      "reviewsCount": 26,
+      "details": [
+        "Coton soyeux haut de gamme",
+        "Col rond à côtes fines",
+        "Motif monogramme de prestige",
+        "Détail de couture signature"
+      ],
+      "arabicDetails": [
+        "قطن حريري ناعم عالي الجودة",
+        "ياقة دائرية مضلعة ناعمة",
+        "نقوش مونوغرام فاخرة",
+        "تفاصيل خياطة مميزة للماركة"
+      ],
+      "isBestSeller": true,
+      "isNewArrival": false
+    },
+    {
+      "id": "cap-miu-miu",
+      "name": "Miu Miu Cap",
+      "frenchName": "Casquette Miu Miu",
+      "arabicName": "قبعة ميو ميو",
+      "description": "Casquette en gabardine de coton Miu Miu, arborant le logo brodé de manière minimaliste et chic.",
+      "arabicDescription": "قبعة ميو ميو مصنوعة من قطن الغاباردين المتين، وتتميز بشعار ميو ميو المطرز بأسلوب بسيط وأنيق.",
+      "price": 3500,
+      "category": "caps",
+      "images": [
+        "/products/cap-miu-miu.png"
+      ],
+      "colors": [
+        {
+          "name": "Pastel Pink",
+          "frenchName": "Rose Pastel",
+          "arabicName": "وردي فاتح",
+          "value": "#FFD1DC"
+        },
+        {
+          "name": "Midnight Black",
+          "frenchName": "Noir Profond",
+          "arabicName": "أسود داكن",
+          "value": "#111111"
+        }
+      ],
+      "sizes": [
+        "Standard"
+      ],
+      "rating": 4.6,
+      "reviewsCount": 8,
+      "details": [
+        "Coton de gabardine de haute qualité",
+        "Languette de réglage à l'arrière",
+        "Broderie logo Miu Miu",
+        "Idéal pour un look casual et tendance"
+      ],
+      "arabicDetails": [
+        "قطن غاباردين عالي الجودة ومتين",
+        "حزام خلفي قابل للتعديل",
+        "تطريز شعار ميو ميو الأنيق",
+        "مثالية لإطلالة عصرية يومية"
+      ],
+      "isBestSeller": false,
+      "isNewArrival": false
+    },
+    {
+      "id": "cap-gucci",
+      "name": "Gucci GG Canvas Cap",
+      "frenchName": "Casquette Gucci GG",
+      "arabicName": "قبعة غوتشي GG",
+      "description": "L'emblématique casquette de baseball Gucci en toile GG suprême avec bande Web signature.",
+      "arabicDescription": "قبعة بيسبول غوتشي الأيقونية مصنوعة من قماش GG الفاخر مع الشريط الرياضي المميز للماركة.",
+      "price": 3900,
+      "category": "caps",
+      "images": [
+        "/products/cap-gucci.png"
+      ],
+      "colors": [
+        {
+          "name": "Classic Beige",
+          "frenchName": "Beige Classique",
+          "arabicName": "بيج كلاسيكي",
+          "value": "#C2B280"
+        },
+        {
+          "name": "Onyx Black",
+          "frenchName": "Noir Onyx",
+          "arabicName": "أسود فاحم",
+          "value": "#000000"
+        }
+      ],
+      "sizes": [
+        "S/M",
+        "L/XL"
+      ],
+      "rating": 4.9,
+      "reviewsCount": 33,
+      "details": [
+        "Toile GG Suprême de prestige",
+        "Détail de bande Web verte et rouge",
+        "Fermeture auto-agrippante réglable",
+        "Fabriqué avec le souci du détail"
+      ],
+      "arabicDetails": [
+        "قماش GG الفاخر والأيقوني",
+        "شريط غوتشي المميز باللونين الأخضر والأحمر",
+        "شريط خلفي قابل للتعديل بسهولة",
+        "صنعت بأعلى معايير الجودة"
+      ],
+      "isBestSeller": true,
+      "isNewArrival": false
+    },
+    {
+      "id": "cap-louis-vuitton",
+      "name": "Louis Vuitton Monogram Cap",
+      "frenchName": "Casquette Louis Vuitton Monogram",
+      "arabicName": "قبعة لويس فيتون مونوغرام",
+      "description": "Casquette de baseball Louis Vuitton dotée d'une superbe finition en toile monogramme et de détails en cuir fin.",
+      "arabicDescription": "قبعة بيسبول من لويس فيتون تتميز بنقشة مونوغرام الفاخرة مع لمسات نهائية من الجلد الطبيعي الراقي.",
+      "price": 3900,
+      "category": "caps",
+      "images": [
+        "/products/cap-louis-vuitton (1).png",
+        "/products/cap-louis-vuitton (2).png",
+        "/products/cap-louis-vuitton (3).png"
+      ],
+      "colors": [
+        {
+          "name": "Brown Monogram",
+          "frenchName": "Monogram Brun",
+          "arabicName": "بني مونوغرام",
+          "value": "#704214"
+        },
+        {
+          "name": "Slate Black",
+          "frenchName": "Noir Ardoise",
+          "arabicName": "أسود داكن",
+          "value": "#1C1C1C"
+        }
+      ],
+      "sizes": [
+        "Standard"
+      ],
+      "rating": 4.8,
+      "reviewsCount": 15,
+      "details": [
+        "Toile Jacquard de prestige",
+        "Détails et lanière en cuir naturel",
+        "Boucle métallique gravée",
+        "Un accessoire ultra-luxe"
+      ],
+      "arabicDetails": [
+        "قماش جاكار فاخر منسوج بدقة",
+        "تفاصيل وحزام خلفي من الجلد الطبيعي",
+        "إبزيم معدني محفور بشعار الماركة",
+        "إكسسوار راقٍ وفخم"
+      ],
+      "isBestSeller": false,
+      "isNewArrival": false
+    },
+    {
+      "id": "ensemble-prada",
+      "name": "Prada Sport Tech Set",
+      "frenchName": "Ensemble Technique Prada",
+      "arabicName": "طقم برادا الرياضي التقني",
+      "description": "Ensemble Prada de style urbain et moderne, fabriqué dans un tissu technique extensible et ultra-confortable.",
+      "arabicDescription": "طقم برادا ذو طابع رياضي عصري، مصنوع من نسيج تقني مرن ومقاوم للماء يوفر راحة وحرية حركة كاملة.",
+      "price": 9500,
+      "category": "ensembles",
+      "images": [
+        "/products/ensemble-prada.png"
+      ],
+      "colors": [
+        {
+          "name": "Matte Black",
+          "frenchName": "Noir Mat",
+          "arabicName": "أسود مطفأ",
+          "value": "#151515"
+        },
+        {
+          "name": "Slate Grey",
+          "frenchName": "Gris Ardoise",
+          "arabicName": "رمادي داكن",
+          "value": "#4E5154"
+        }
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "rating": 4.8,
+      "reviewsCount": 17,
+      "details": [
+        "Tissu extensible et déperlant",
+        "Logo triangle rouge emblématique Prada Linea Rossa",
+        "Fermetures éclair scellées",
+        "Idéal pour un look sportswear de luxe"
+      ],
+      "arabicDetails": [
+        "نسيج مرن ومقاوم للرطوبة والماء",
+        "شعار برادا المثلث الأحمر الشهير",
+        "سحابات معدنية محكمة الإغلاق",
+        "مثالي لإطلالة رياضية فاخرة"
+      ],
+      "isBestSeller": false,
+      "isNewArrival": true
+    },
+    {
+      "id": "ensemble-gucci",
+      "name": "Gucci Luxury Casual Set",
+      "frenchName": "Ensemble Gucci Casual de Luxe",
+      "arabicName": "طقم غوتشي الكاجوال الفاخر",
+      "description": "Ensemble décontracté Gucci de haute couture, alliant confort absolu et détails signatures raffinés.",
+      "arabicDescription": "طقم غوتشي كاجوال راقي يجمع بين الراحة المطلقة وتفاصيل غوتشي الكلاسيكية الأنيقة.",
+      "price": 11000,
+      "category": "ensembles",
+      "images": [
+        "/products/ensemble-gucci.png"
+      ],
+      "colors": [
+        {
+          "name": "Forest Green",
+          "frenchName": "Vert Forêt",
+          "arabicName": "أخضر داكن",
+          "value": "#1C352D"
+        },
+        {
+          "name": "Classic Navy",
+          "frenchName": "Bleu Marine",
+          "arabicName": "أزرق ملكي",
+          "value": "#0A1128"
+        }
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL"
+      ],
+      "rating": 4.9,
+      "reviewsCount": 20,
+      "details": [
+        "Mélange de coton double face très doux",
+        "Bande Web latérale iconique de Gucci",
+        "Finitions côtelées de haute qualité",
+        "Un style athlétique chic inégalé"
+      ],
+      "arabicDetails": [
+        "مزيج قطني مزدوج ناعم ودافئ",
+        "شريط غوتشي الجانبي الأيقوني",
+        "أطراف مضلعة عالية الجودة",
+        "نمط رياضي كلاسيكي فريد"
+      ],
+      "isBestSeller": true,
+      "isNewArrival": false
+    },
+    {
+      "id": "shoe-balenciaga",
+      "name": "Balenciaga Triple S Sneakers",
+      "frenchName": "Baskets Balenciaga Triple S",
+      "arabicName": "حذاء بالنسياغا تريبل إس",
+      "description": "Les iconiques baskets de luxe à semelle triple de Balenciaga, synonymes de style urbain haut de gamme.",
+      "arabicDescription": "حذاء بالنسياغا الرياضي الأيقوني ذو النعل الثلاثي السميك، رمز الأناقة العصرية والستريت وير الفاخر.",
+      "price": 7500,
+      "category": "shoes",
+      "images": [
+        "/products/shoe-balenciaga.png"
+      ],
+      "colors": [
+        {
+          "name": "Triple White",
+          "frenchName": "Blanc Intégral",
+          "arabicName": "أبيض كامل",
+          "value": "#FFFFFF"
+        },
+        {
+          "name": "Onyx Black",
+          "frenchName": "Noir Onyx",
+          "arabicName": "أسود فاحم",
+          "value": "#111111"
+        }
+      ],
+      "sizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "rating": 4.8,
+      "reviewsCount": 29,
+      "details": [
+        "Semelle complexe à trois épaisseurs",
+        "Taille brodée sur le bout de la chaussure",
+        "Logos Balenciaga imprimés et gravés",
+        "Excellent confort et amorti"
+      ],
+      "arabicDetails": [
+        "نعل مبتكر ثلاثي الطبقات متين",
+        "مقاس الحذاء مطرز في مقدمة الحذاء",
+        "شعار بالنسياغا مطبوع ومحفور بدقة",
+        "يوفر راحة فائقة وامتصاصًا للصدمات"
+      ],
+      "isBestSeller": false,
+      "isNewArrival": true
+    },
+    {
+      "id": "shoe-dolce-gabbana",
+      "name": "Dolce & Gabbana Portofino Sneakers",
+      "frenchName": "Baskets Dolce & Gabbana Portofino",
+      "arabicName": "حذاء دولتشي آند غابانا بورتوفينو",
+      "description": "Baskets élégantes et épurées Dolce & Gabbana Portofino en cuir d'agneau souple avec patch logo au dos.",
+      "arabicDescription": "حذاء دولتشي آند غابانا بورتوفينو الأنيق المصنوع من جلد الحمل الطبيعي الناعم مع شعار معدني مميز في الخلف.",
+      "price": 6800,
+      "category": "shoes",
+      "images": [
+        "/products/shoe-dolce-gabbana.png"
+      ],
+      "colors": [
+        {
+          "name": "White & Gold",
+          "frenchName": "Blanc & Or",
+          "arabicName": "أبيض وذهبي",
+          "value": "#FFFDD0"
+        },
+        {
+          "name": "White & Black",
+          "frenchName": "Blanc & Noir",
+          "arabicName": "أبيض وأسود",
+          "value": "#FFFFFF"
+        }
+      ],
+      "sizes": [
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "rating": 4.7,
+      "reviewsCount": 14,
+      "details": [
+        "100% Cuir nappa de qualité supérieure",
+        "Détails métallisés dorés",
+        "Semelle extérieure en caoutchouc antidérapant",
+        "Fabriqué avec le plus grand soin"
+      ],
+      "arabicDetails": [
+        "جلد نابا طبيعي فاخر 100%",
+        "تفاصيل معدنية ذهبية أنيقة",
+        "نعل مطاطي متين مانع للانزلاق",
+        "صنع بعناية فائقة وتصميم إيطالي راقٍ"
+      ],
+      "isBestSeller": false,
+      "isNewArrival": false
+    },
+    {
+      "id": "shoe-stefano-ricci",
+      "name": "Stefano Ricci Suede Loafers",
+      "frenchName": "Mocassins en Daim Stefano Ricci",
+      "arabicName": "موكاسان ستيفانو ريتشي جلد شاموا",
+      "description": "Mocassins ultra-luxueux en daim de chez Stefano Ricci, ornés de l'aigle en métal emblématique de la maison.",
+      "arabicDescription": "حذاء موكاسان فخم للغاية من تصميم ستيفانو ريتشي مصنوع من جلد الغزال الفاخر، مزين بشعار النسر المعدني الأيقوني.",
+      "price": 8500,
+      "category": "shoes",
+      "images": [
+        "/products/shoe-stefano-ricci.png"
+      ],
+      "colors": [
+        {
+          "name": "Navy Blue",
+          "frenchName": "Bleu Marine",
+          "arabicName": "أزرق ملكي",
+          "value": "#0F1F38"
+        },
+        {
+          "name": "Chocolate Brown",
+          "frenchName": "Brun Chocolat",
+          "arabicName": "بني شوكولاتة",
+          "value": "#3D2314"
+        }
+      ],
+      "sizes": [
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "rating": 5.0,
+      "reviewsCount": 12,
+      "details": [
+        "Cuir de veau velours (Daim) sélectionné",
+        "Aigle royal en métal galvanisé à l'avant",
+        "Semelle intérieure rembourrée de grand confort",
+        "Le summum du luxe masculin"
+      ],
+      "arabicDetails": [
+        "جلد غزال (شامواه) طبيعي فاخر مختار بعناية",
+        "شعار النسر الملكي من المعدن المجلفن الفاخر",
+        "نعل داخلي مبطن لتوفير أقصى درجات الراحة",
+        "قمة الفخامة الرجالية والتميز"
+      ],
+      "isBestSeller": true,
+      "isNewArrival": false
+    }
+  ]
+}
